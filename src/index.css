@@ -1,107 +1,104 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 /*
-  Palette – "Dark Neutral + Blue Accent"
-  #090909  → HSL  0   0%   4%
-  #1E1E20  → HSL 240   3%  12%
-  #3B3B3D  → HSL 240   2%  24%
-  #797979  → HSL   0   0%  47%
-  #9E9EA2  → HSL 240   2%  63%
-  #2B59B0  → HSL 219  61%  43%
+  Palette – "Deep Midnight + Royal Blue"
+  #02060E  → HSL 220 75% 3.1%
+  #0356C5  → HSL 214.3 97% 39.2%
+  #FFFFFF  → HSL 0 0% 100%
 */
 
 @layer base {
   :root {
-    --background:          0   0%   4%;
-    --foreground:        240   2%  63%;
+    --background:          220  75% 3.1%;
+    --foreground:            0   0% 100%;
 
-    --card:              240   3%  12%;
-    --card-foreground:   240   2%  63%;
+    --card:                220  75%   5%;
+    --card-foreground:       0   0% 100%;
 
-    --popover:           240   3%  12%;
-    --popover-foreground:240   2%  63%;
+    --popover:             220  75% 3.1%;
+    --popover-foreground:    0   0% 100%;
 
-    --primary:           219  61%  43%;
-    --primary-foreground:  0   0% 100%;
+    --primary:             214.3 97% 39.2%;
+    --primary-foreground:    0   0% 100%;
 
-    --secondary:         240   2%  24%;
-    --secondary-foreground:240 2%  63%;
+    --secondary:           214.3 97%  15%;
+    --secondary-foreground:  0   0% 100%;
 
-    --muted:             240   2%  24%;
-    --muted-foreground:    0   0%  47%;
+    --muted:               220  75%   6%;
+    --muted-foreground:      0   0%  70%;
 
-    --accent:            219  61%  43%;
-    --accent-foreground:   0   0% 100%;
+    --accent:              214.3 97% 39.2%;
+    --accent-foreground:     0   0% 100%;
 
-    --destructive:         0  72%  51%;
-    --destructive-foreground: 0 0% 100%;
+    --destructive:           0  72%  51%;
+    --destructive-foreground:0   0% 100%;
 
-    --border:            240   2%  24%;
-    --input:             240   2%  24%;
-    --ring:              219  61%  43%;
+    --border:              214.3 97%  15%;
+    --input:               214.3 97%  15%;
+    --ring:                214.3 97% 39.2%;
 
     /* Sharp corners globally */
     --radius: 0.3rem;
 
-    --dark-bg:             0   0%   4%;
-    --dark-bg-foreground: 240   2%  63%;
+    --dark-bg:             220  75% 3.1%;
+    --dark-bg-foreground:    0   0% 100%;
 
-    --gradient-primary: linear-gradient(135deg, hsl(219, 61%, 43%), hsl(219, 61%, 55%));
-    --gradient-hero:    linear-gradient(180deg, hsl(0, 0%, 4%) 0%, hsl(240, 3%, 8%) 60%, hsl(219, 35%, 10%) 100%);
-    --gradient-accent:  linear-gradient(135deg, hsl(219, 61%, 43%), hsl(219, 61%, 58%));
+    --gradient-primary: linear-gradient(135deg, hsl(214.3, 97%, 39.2%), hsl(214.3, 97%, 50%));
+    --gradient-hero:    linear-gradient(180deg, hsl(220, 75%, 3.1%) 0%, hsl(220, 75%, 6%) 60%, hsl(214.3, 97%, 12%) 100%);
+    --gradient-accent:  linear-gradient(135deg, hsl(214.3, 97%, 39.2%), hsl(214.3, 97%, 45%));
 
     /* Crisp shadows — precise offset, minimal blur */
-    --shadow-card:       0 1px 4px 0 hsl(0 0% 0% / 0.7), 0 0 0 1px hsl(240 2% 24% / 0.6);
-    --shadow-card-hover: 0 2px 12px -2px hsl(219 61% 43% / 0.3), 0 0 0 1px hsl(219 61% 43% / 0.3);
-    --shadow-hero:       0 4px 24px -4px hsl(219 61% 43% / 0.4);
+    --shadow-card:       0 1px 4px 0 hsl(220 75% 0% / 0.7), 0 0 0 1px rgba(3, 86, 197, 0.4);
+    --shadow-card-hover: 0 2px 12px -2px rgba(3, 86, 197, 0.4), 0 0 0 1px rgba(3, 86, 197, 0.4);
+    --shadow-hero:       0 4px 24px -4px rgba(3, 86, 197, 0.4);
 
-    --font-heading: 'Plus Jakarta Sans', sans-serif;
+    --font-heading: 'Orbitron', sans-serif;
     --font-body:    'Inter', sans-serif;
 
-    --sidebar-background:          240   3%  12%;
-    --sidebar-foreground:          240   2%  63%;
-    --sidebar-primary:             219  61%  43%;
+    --sidebar-background:          220  75%   5%;
+    --sidebar-foreground:            0   0% 100%;
+    --sidebar-primary:             214.3 97% 39.2%;
     --sidebar-primary-foreground:    0   0% 100%;
-    --sidebar-accent:              240   2%  24%;
-    --sidebar-accent-foreground:   240   2%  63%;
-    --sidebar-border:              240   2%  24%;
-    --sidebar-ring:                219  61%  43%;
+    --sidebar-accent:              214.3 97%  15%;
+    --sidebar-accent-foreground:     0   0% 100%;
+    --sidebar-border:              214.3 97%  15%;
+    --sidebar-ring:                214.3 97% 39.2%;
   }
 
   .dark {
-    --background:          0   0%   4%;
-    --foreground:        240   2%  63%;
-    --card:              240   3%  12%;
-    --card-foreground:   240   2%  63%;
-    --popover:           240   3%  12%;
-    --popover-foreground:240   2%  63%;
-    --primary:           219  61%  43%;
-    --primary-foreground:  0   0% 100%;
-    --secondary:         240   2%  24%;
-    --secondary-foreground:240 2%  63%;
-    --muted:             240   2%  24%;
-    --muted-foreground:    0   0%  47%;
-    --accent:            219  61%  43%;
-    --accent-foreground:   0   0% 100%;
-    --destructive:         0  72%  51%;
-    --destructive-foreground: 0 0% 100%;
-    --border:            240   2%  24%;
-    --input:             240   2%  24%;
-    --ring:              219  61%  43%;
-    --shadow-card:       0 1px 4px 0 hsl(0 0% 0% / 0.7), 0 0 0 1px hsl(240 2% 24% / 0.6);
-    --shadow-card-hover: 0 2px 12px -2px hsl(219 61% 43% / 0.3), 0 0 0 1px hsl(219 61% 43% / 0.3);
-    --sidebar-background:240   3%  12%;
-    --sidebar-foreground:240   2%  63%;
-    --sidebar-primary:   219  61%  43%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent:    240   2%  24%;
-    --sidebar-accent-foreground:240 2%  63%;
-    --sidebar-border:    240   2%  24%;
-    --sidebar-ring:      219  61%  43%;
+    --background:          220  75% 3.1%;
+    --foreground:            0   0% 100%;
+    --card:                220  75%   5%;
+    --card-foreground:       0   0% 100%;
+    --popover:             220  75% 3.1%;
+    --popover-foreground:    0   0% 100%;
+    --primary:             214.3 97% 39.2%;
+    --primary-foreground:    0   0% 100%;
+    --secondary:           214.3 97%  15%;
+    --secondary-foreground:  0   0% 100%;
+    --muted:               220  75%   6%;
+    --muted-foreground:      0   0%  70%;
+    --accent:              214.3 97% 39.2%;
+    --accent-foreground:     0   0% 100%;
+    --destructive:           0  72%  51%;
+    --destructive-foreground:0   0% 100%;
+    --border:              214.3 97%  15%;
+    --input:               214.3 97%  15%;
+    --ring:                214.3 97% 39.2%;
+    --shadow-card:       0 1px 4px 0 hsl(220 75% 0% / 0.7), 0 0 0 1px rgba(3, 86, 197, 0.4);
+    --shadow-card-hover: 0 2px 12px -2px rgba(3, 86, 197, 0.4), 0 0 0 1px rgba(3, 86, 197, 0.4);
+    --sidebar-background:  220  75%   5%;
+    --sidebar-foreground:    0   0% 100%;
+    --sidebar-primary:     214.3 97% 39.2%;
+    --sidebar-primary-foreground:0 0% 100%;
+    --sidebar-accent:      214.3 97%  15%;
+    --sidebar-accent-foreground: 0   0% 100%;
+    --sidebar-border:      214.3 97%  15%;
+    --sidebar-ring:        214.3 97% 39.2%;
   }
 }
 
@@ -117,10 +114,12 @@
     overflow-x: hidden;
   }
 
-  /* Headings — tight tracking for crisp, technical feel */
+  /* Headings — large, bold, uppercase, wide tracking */
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-heading);
-    letter-spacing: -0.02em;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    font-weight: 700;
   }
 
   /* Touch devices: restore system cursor */
@@ -152,10 +151,7 @@
 @layer utilities {
   /* ── Grid / dot background pattern ─────────────────────── */
   .grid-pattern {
-    background-image:
-      linear-gradient(hsl(240 2% 63% / 0.035) 1px, transparent 1px),
-      linear-gradient(90deg, hsl(240 2% 63% / 0.035) 1px, transparent 1px);
-    background-size: 48px 48px;
+    display: none;
   }
 
   .dot-pattern {
@@ -222,5 +218,14 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+  }
+
+  /* Outline text for oversized numbers */
+  .text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1.5px hsl(var(--dark-bg-foreground) / 0.65);
+  }
+  .dark .text-outline {
+    -webkit-text-stroke: 1.5px hsl(var(--dark-bg-foreground) / 0.65);
   }
 }

@@ -21,27 +21,32 @@ const HowWeHelpSection = () => {
   const grid   = useScrollReveal({ threshold: 0.08 });
 
   return (
-    <section id="how-we-help" className="py-16 sm:py-24 bg-dark relative overflow-hidden">
+    <section id="how-we-help" className="pt-32 sm:pt-40 pb-8 sm:pb-12 relative overflow-hidden">
       {/* Grid pattern */}
       <div className="absolute inset-0 grid-pattern pointer-events-none opacity-60" />
 
       <div className="container mx-auto px-4 lg:px-8 relative z-10">
-        <div
-          ref={header.ref}
-          className={`max-w-2xl mb-10 sm:mb-14 transition-all duration-700 ${
-            header.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-          }`}
-        >
-          <span className="section-label mb-4 inline-flex">How We Help</span>
-          <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-bold text-dark-bg-foreground mt-4 mb-3">
-            Your full-cycle <span className="text-gradient-primary">tech partner</span>
-          </h2>
-          <p className="text-dark-bg-foreground/55 text-sm sm:text-base leading-relaxed">
-            We don't just build — we plan, execute, maintain, and take full ownership of your digital journey.
-          </p>
-        </div>
+        <div className="w-full">
+          <div
+            ref={header.ref}
+            className={`relative max-w-2xl mb-10 sm:mb-14 transition-all duration-700 ${
+              header.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+            }`}
+          >
+            {/* Ghost Number */}
+            <div className="absolute -top-12 -left-4 sm:-top-20 sm:-left-8 text-[6rem] sm:text-[10rem] font-heading font-black leading-none pointer-events-none select-none text-outline opacity-20 -z-10">
+              02
+            </div>
+            <span className="section-label mb-4 inline-flex relative z-10">How We Help</span>
+            <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-bold text-dark-bg-foreground mt-8 mb-3 relative z-10">
+              Your full-cycle <span className="text-gradient-primary">tech partner</span>
+            </h2>
+            <p className="text-dark-bg-foreground/55 text-sm sm:text-base leading-relaxed">
+              We don't just build — we plan, execute, maintain, and take full ownership of your digital journey.
+            </p>
+          </div>
 
-        <div ref={grid.ref} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-dark-bg-foreground/10 max-w-4xl">
+          <div ref={grid.ref} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-dark-bg-foreground/10 max-w-4xl">
           {steps.map((step, i) => (
             <div
               key={step.label}
@@ -66,6 +71,7 @@ const HowWeHelpSection = () => {
               </span>
             </div>
           ))}
+        </div>
         </div>
       </div>
     </section>

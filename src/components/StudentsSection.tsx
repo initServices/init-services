@@ -13,23 +13,27 @@ const StudentsSection = () => {
   const right = useScrollReveal({ threshold: 0.15 });
 
   return (
-    <section id="students" className="py-16 sm:py-24 bg-background border-t border-border">
+    <section id="students" className="pt-32 sm:pt-40 pb-0 border-t border-border/10">
       <div className="container mx-auto px-4 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-start">
+        <div className="flex flex-col gap-12 max-w-5xl">
 
-          {/* Left */}
+          {/* Top Header */}
           <div
             ref={left.ref}
-            className={`lg:sticky lg:top-24 transition-all duration-700 ${
-              left.isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-10"
+            className={`relative transition-all duration-700 w-full ${
+              left.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
             }`}
           >
-            <span className="section-label mb-5 inline-flex">For Students</span>
-            <h2 className="font-heading text-2xl sm:text-4xl font-bold text-foreground mt-4 mb-4">
+            {/* Ghost Number */}
+            <div className="absolute -top-12 -left-4 sm:-top-20 sm:-left-8 text-[6rem] sm:text-[10rem] font-heading font-black leading-none pointer-events-none select-none text-outline opacity-20 -z-10">
+              03
+            </div>
+            <span className="section-label mb-5 inline-flex relative z-10">For Students</span>
+            <h2 className="font-heading text-2xl sm:text-4xl font-bold text-foreground mt-8 mb-4 relative z-10">
               Level up your <span className="text-gradient-primary">tech skills</span>
             </h2>
             <div className="w-10 h-[2px] bg-primary mb-5" />
-            <p className="text-muted-foreground text-sm sm:text-base mb-8 leading-relaxed">
+            <p className="text-muted-foreground text-sm sm:text-base mb-8 leading-relaxed max-w-lg">
               Init Services helps students build real-world skills, contribute to open source, and create standout projects for their careers.
             </p>
             <Button variant="default" className="rounded w-full sm:w-auto px-6">
@@ -37,13 +41,13 @@ const StudentsSection = () => {
             </Button>
           </div>
 
-          {/* Right */}
-          <div ref={right.ref} className="space-y-px bg-border">
+          {/* Offerings list */}
+          <div ref={right.ref} className="w-full space-y-px bg-border shadow-md">
             {offerings.map((item, i) => (
               <div
                 key={item.title}
-                className={`group relative bg-background p-5 hover:bg-card active:bg-card transition-all duration-250 ${
-                  right.isVisible ? "opacity-100 translate-x-0" : "opacity-0 translate-x-10"
+                className={`group relative bg-background p-5 hover:bg-card active:bg-card transition-all duration-250 flex flex-col sm:flex-row items-start text-left ${
+                  right.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
                 style={{ transitionDelay: `${i * 100}ms`, transitionDuration: "600ms" }}
               >

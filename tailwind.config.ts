@@ -14,7 +14,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ['Plus Jakarta Sans', 'sans-serif'],
+        heading: ['Orbitron', 'sans-serif'],
         body: ['Inter', 'sans-serif'],
       },
       colors: {

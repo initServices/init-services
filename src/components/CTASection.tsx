@@ -10,7 +10,7 @@ const CTASection = () => {
 
   return (
     <>
-      <section className="py-16 sm:py-24 bg-background border-t border-border relative overflow-hidden">
+      <section className="pt-32 sm:pt-40 pb-8 sm:pb-12 border-t border-border/10 relative overflow-hidden">
         {/* Grid overlay */}
         <div className="absolute inset-0 grid-pattern pointer-events-none opacity-70" />
         {/* Blue corner glow */}
@@ -25,10 +25,14 @@ const CTASection = () => {
             content.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
           }`}
         >
-          {/* Left-aligned, not centered */}
-          <div className="max-w-2xl">
-            <span className="section-label mb-5 inline-flex">Get Started</span>
-            <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-4 mb-4">
+          {/* Left-aligned content matching HeroSection guide */}
+          <div className="relative max-w-2xl">
+            {/* Ghost Number */}
+            <div className="absolute -top-12 -left-4 sm:-top-20 sm:-left-8 text-[6rem] sm:text-[10rem] font-heading font-black leading-none pointer-events-none select-none text-outline opacity-20 -z-10">
+              05
+            </div>
+            <span className="section-label mb-5 inline-flex relative z-10">Get Started</span>
+            <h2 className="font-heading text-2xl sm:text-4xl lg:text-5xl font-bold text-foreground mt-8 mb-4 relative z-10">
               Ready to <span className="text-gradient-primary">transform</span><br className="hidden sm:block" /> your business?
             </h2>
             <div className="w-10 h-[2px] bg-primary mb-5" />
